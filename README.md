@@ -12,7 +12,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 |---|---|
 | Name | Suraj |
 | Track | Cyber Security |
-| Platform | Sudo |
+| Platform | Tutedude |
 | Courses | 1 |
 | Learning hours | 4 (as of 22 December 2026) |
 

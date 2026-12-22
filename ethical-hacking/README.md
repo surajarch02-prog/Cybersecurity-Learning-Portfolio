@@ -1,7 +1,7 @@
 # Ethical Hacking Assignments
 
 **Name:** Suraj (GitHub: surajarch02-prog)
-**Course:** Ethical Hacking (Sudo)
+**Course:** Ethical Hacking (Tutedude)
 
 | No. | Topic | Report |
 |---|---|---|
