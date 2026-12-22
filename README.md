@@ -1,110 +1,70 @@
+# Cybersecurity Learning Portfolio
 
-Cybersecurity Learning Portfolio
+**Suraj** · Cybersecurity learner · Authorized labs and technical documentation
 
-📂 [Ethical Hacking Assignments](ethical-hacking/)
+This repository records my cybersecurity learning, practical exercises and reports.
 
-Professional Cybersecurity Learning | Authorized Security Labs | Technical Documentation
+**Status:** Initial setup, learning in progress
 
-About This Portfolio
+## Coursework: Ethical Hacking
 
-This repository documents my cybersecurity learning journey, technical development, authorized practical exercises, and independent security research.
+| No. | Topic | Report |
+|---|---|---|
+| 1 | Equifax Data Breach Case Study | [View PDF](ethical-hacking/Assignment_1_Equifax_Case_Study_Suraj.pdf) |
+| 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) |
+| 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj.pdf) |
+| 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) |
 
-The objective is to build a strong foundation in cybersecurity and progressively develop practical skills through structured learning, controlled laboratory environments, technical analysis, and evidence-based documentation.
+## Focus Areas
 
-This portfolio is intended to demonstrate actual learning progress, practical work, problem-solving methodology, and technical understanding.
+| Area | Topics |
+|---|---|
+| Foundations | Cybersecurity fundamentals, networking, protocol analysis, Linux and Kali Linux |
+| Reconnaissance | OSINT, network scanning, enumeration |
+| Web security | OWASP Top 10, Burp Suite, authentication, authorization, IDOR, business logic |
+| Assessment | Vulnerability assessment, fuzzing, security automation |
+| Defense and reporting | Defensive fundamentals, vulnerability analysis, professional reporting |
 
-Technical Focus Areas
+## Skill Levels
 
-- Cybersecurity Fundamentals
-- Networking and Protocol Analysis
-- Linux and Kali Linux
-- Reconnaissance and OSINT
-- Network Scanning and Enumeration
-- Web Technologies and Web Security
-- OWASP Top 10
-- Burp Suite and Web Application Testing
-- Vulnerability Assessment
-- Fuzzing and Security Automation
-- Authentication and Authorization
-- IDOR and Access Control
-- Business Logic Security
-- Defensive Security Fundamentals
-- Vulnerability Analysis and Professional Reporting
+| Level | Meaning |
+|---|---|
+| Learning | Currently studying the topic |
+| Practiced | Practical exercises completed |
+| Demonstrated | Supported by documented evidence |
 
-Practical Labs
-
-Practical exercises will be documented using authorized environments, intentionally vulnerable applications, controlled test systems, and cybersecurity training platforms.
+## Lab Report Format
 
 Each lab report will aim to include:
 
-- Objective and authorized scope
-- Lab environment and configuration
-- Testing methodology
-- Tools and techniques used
-- Observations and evidence
-- Technical analysis
-- Identified security issues
-- Risk and impact assessment
-- Recommended remediation
-- Lessons learned
+1. Objective and authorized scope
+2. Lab environment and configuration
+3. Methodology, tools and techniques
+4. Observations and evidence
+5. Technical analysis and identified issues
+6. Risk, impact and recommended remediation
+7. Lessons learned
 
-Technical Documentation
+## Roadmap
 
-This repository will contain original technical notes, explanations, command references, security concepts, practical observations, and research documentation written in my own words.
+1. Cybersecurity and networking fundamentals
+2. Linux and system administration
+3. Reconnaissance, scanning and enumeration
+4. Web technologies and application security
+5. Authorized vulnerability assessment exercises
+6. Root cause analysis, remediation and reporting
 
-Documentation will prioritize:
+## Ethical Testing Commitment
 
-- Technical accuracy
-- Clear explanations
-- Reproducible methodology
-- Evidence-based conclusions
-- Security implications
-- Practical remediation guidance
+I test only:
 
-Learning and Skill Development
+- systems I own
+- environments where I have explicit permission
+- intentionally vulnerable applications
+- legal training labs and CTF platforms
 
-Skills and topics will be tracked according to actual progress:
+I do not access, scan, exploit or disrupt any third-party system without authorization.
 
-- Learning: Currently studying the topic.
-- Practiced: Practical exercises have been completed.
-- Demonstrated: Understanding and practical capability are supported by documented evidence.
+## References
 
-No skill will be described as demonstrated or mastered without appropriate supporting work.
-
-Professional Development Roadmap
-
-1. Establish strong cybersecurity and networking fundamentals.
-2. Develop Linux and system administration knowledge.
-3. Understand reconnaissance, scanning, and enumeration.
-4. Study web technologies and application security.
-5. Perform authorized vulnerability assessment exercises.
-6. Analyze findings and understand their root causes.
-7. Develop remediation and professional reporting skills.
-8. Maintain technical documentation and continuous learning.
-
-Ethical Testing Commitment
-
-All security testing documented in this repository is intended for:
-
-- Systems owned by me.
-- Explicitly authorized testing environments.
-- Intentionally vulnerable applications.
-- Legal cybersecurity training labs and CTF platforms.
-
-No unauthorized access, scanning, exploitation, data collection, or disruption of third-party systems is intended or permitted.
-
-References and Learning Resources
-
-Technical documentation and learning references will be credited to their respective authors and organizations.
-
-External references may include official security standards, documentation, training platforms, and open-source security projects.
-
-Portfolio Status
-
-Status: Initial Setup / Learning in Progress
-
-This portfolio will evolve as new topics are studied, practical exercises are completed, and original technical documentation is developed.
-
----
-
-This repository represents an ongoing cybersecurity learning and practical development project.
+Sources are credited in each report to their original authors and organizations.
