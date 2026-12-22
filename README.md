@@ -6,6 +6,16 @@ This repository records my cybersecurity learning, practical exercises and repor
 
 **Status:** Initial setup, learning in progress
 
+## Learner Profile
+
+| | |
+|---|---|
+| Name | Suraj |
+| Track | Cyber Security |
+| Platform | Sudo |
+| Courses | 1 |
+| Learning hours | 4 (as of 22 December 2026) |
+
 ## Coursework: Ethical Hacking
 
 | No. | Topic | Report |
