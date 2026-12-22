@@ -1,6 +1,8 @@
 
 Cybersecurity Learning Portfolio
 
+📂 [Ethical Hacking Assignments](ethical-hacking/)
+
 Professional Cybersecurity Learning | Authorized Security Labs | Technical Documentation
 
 About This Portfolio
