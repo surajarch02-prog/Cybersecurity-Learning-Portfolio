@@ -24,7 +24,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) | Approved |
 | 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
 | 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
-| 5 | Linux Security and Networking | Report to be added | Approved |
+| 5 | Linux Security and Networking | [View files](ethical-hacking/Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
 | 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
 
 ## Focus Areas
