@@ -11,3 +11,4 @@
 | 4 | Terminal Ninja Skills | [PDF](Assignment_4_Terminal_Ninja_Skills_Suraj/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
 | 5 | Linux Security and Networking | [Files](Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
 | 6 | Deep Dive into Networking | [Files](Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
+| 8 | Hacking Web Cookies and Sessions | [Files](Assignment_8_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
