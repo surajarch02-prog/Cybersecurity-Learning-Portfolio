@@ -18,12 +18,13 @@ This repository records my cybersecurity learning, practical exercises and repor
 
 ## Coursework: Ethical Hacking
 
-| No. | Topic | Report |
-|---|---|---|
-| 1 | Equifax Data Breach Case Study | [View PDF](ethical-hacking/Assignment_1_Equifax_Case_Study_Suraj.pdf) |
-| 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) |
-| 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj.pdf) |
-| 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) |
+| No. | Topic | Report | Status |
+|---|---|---|---|
+| 1 | Equifax Data Breach Case Study | [View PDF](ethical-hacking/Assignment_1_Equifax_Case_Study_Suraj.pdf) | Approved |
+| 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) | Approved |
+| 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
+| 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
+| 5 | Linux Security and Networking | Report to be added | Approved |
 
 ## Focus Areas
 
