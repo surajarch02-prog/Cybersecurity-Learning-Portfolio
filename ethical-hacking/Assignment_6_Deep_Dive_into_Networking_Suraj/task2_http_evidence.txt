@@ -1,0 +1,9 @@
+===== ASSIGNMENT 6 - TASK 2 HTTP EVIDENCE =====
+Capture: assignment6_neverssl_capture.pcap
+PCAP SHA256:
+1613e2421284bb302ccbc28a6419051c386dfee356a0f53e671492d8b220b64a  /data/data/com.termux/files/home/Assignment6_Isolated_Workspace/assignment6_neverssl_capture.pcap
+
+===== MATCHING HTTP PACKETS =====
+frame.number	ip.src	ip.dst	tcp.srcport	tcp.dstport	http.request.method	http.host	http.request.uri
+732	10.215.173.1	100.20.100.155	42870	80	GET	lushuniquefunkiss.neverssl.com	/online
+737	10.215.173.1	100.20.100.155	42870	80	GET	lushuniquefunkiss.neverssl.com	/online/

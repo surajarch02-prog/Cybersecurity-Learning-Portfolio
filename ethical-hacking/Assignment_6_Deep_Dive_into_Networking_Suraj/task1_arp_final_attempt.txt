@@ -1,0 +1,1 @@
+/proc/net/arp: Permission denied

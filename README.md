@@ -25,7 +25,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
 | 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
 | 5 | Linux Security and Networking | Report to be added | Approved |
-| 6 | Deep Dive into Networking | Report to be added | Approved |
+| 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
 
 ## Focus Areas
 

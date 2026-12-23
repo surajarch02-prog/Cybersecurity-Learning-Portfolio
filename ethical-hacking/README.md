@@ -10,4 +10,4 @@
 | 3 | Defense in Frameworks | [PDF](Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
 | 4 | Terminal Ninja Skills | [PDF](Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
 | 5 | Linux Security and Networking | To be added | Approved |
-| 6 | Deep Dive into Networking | To be added | Approved |
+| 6 | Deep Dive into Networking | [Files](Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
