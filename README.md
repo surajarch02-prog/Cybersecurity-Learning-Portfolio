@@ -26,6 +26,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
 | 5 | Linux Security and Networking | [View files](ethical-hacking/Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
 | 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
+| 8 | Hacking Web Cookies and Sessions | [View files](ethical-hacking/Assignment_8_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
 
 ## Focus Areas
 
