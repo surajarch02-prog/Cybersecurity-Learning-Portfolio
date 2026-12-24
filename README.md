@@ -20,14 +20,14 @@ This repository records my cybersecurity learning, practical exercises and repor
 
 | No. | Topic | Report | Status |
 |---|---|---|---|
-| 1 | Equifax Data Breach Case Study | [View PDF](ethical-hacking/Assignment_1_Equifax_Case_Study_Suraj/Assignment_1_Equifax_Case_Study_Suraj.pdf) | Approved |
-| 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_2_The_Hackers_Kill_Chain_Suraj/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) | Approved |
-| 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_3_Defense_in_Frameworks_Suraj/Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
-| 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_4_Terminal_Ninja_Skills_Suraj/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
-| 5 | Linux Security and Networking | [View files](ethical-hacking/Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
-| 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
-| 8 | Hacking Web Cookies and Sessions | [View files](ethical-hacking/Assignment_8_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
-| 9 | SOP and CORS Misconfigurations | [View files](ethical-hacking/Assignment_9_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |
+| 1 | Equifax Data Breach Case Study | [View PDF](ethical-hacking/Assignment_01_Equifax_Case_Study_Suraj/Assignment_1_Equifax_Case_Study_Suraj.pdf) | Approved |
+| 2 | The Hackers Kill Chain and CIA Triad | [View PDF](ethical-hacking/Assignment_02_The_Hackers_Kill_Chain_Suraj/Assignment_2_The_Hackers_Kill_Chain_Suraj.pdf) | Approved |
+| 3 | Defense in Frameworks (MITRE ATT&CK, Defense in Depth) | [View PDF](ethical-hacking/Assignment_03_Defense_in_Frameworks_Suraj/Assignment_3_Defense_in_Frameworks_Suraj.pdf) | Approved |
+| 4 | Terminal Ninja Skills (Linux commands) | [View PDF](ethical-hacking/Assignment_04_Terminal_Ninja_Skills_Suraj/Assignment_4_Terminal_Ninja_Skills_Suraj.pdf) | Approved |
+| 5 | Linux Security and Networking | [View files](ethical-hacking/Assignment_05_Linux_Security_and_Networking_Suraj/) | Approved |
+| 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_06_Deep_Dive_into_Networking_Suraj/) | Approved |
+| 8 | Hacking Web Cookies and Sessions | [View files](ethical-hacking/Assignment_08_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
+| 9 | SOP and CORS Misconfigurations | [View files](ethical-hacking/Assignment_09_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |
 | 10 | Deep Open Source Intelligence (OSINT) | [View files](ethical-hacking/Assignment_10_Deep_OSINT_Suraj/) | Approved |
 
 ## Focus Areas
