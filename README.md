@@ -27,6 +27,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 5 | Linux Security and Networking | [View files](ethical-hacking/Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
 | 6 | Deep Dive into Networking | [View files](ethical-hacking/Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
 | 8 | Hacking Web Cookies and Sessions | [View files](ethical-hacking/Assignment_8_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
+| 10 | Deep Open Source Intelligence (OSINT) | [View files](ethical-hacking/Assignment_10_Deep_OSINT_Suraj/) | Approved |
 | 9 | SOP and CORS Misconfigurations | [View files](ethical-hacking/Assignment_9_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |
 
 ## Focus Areas

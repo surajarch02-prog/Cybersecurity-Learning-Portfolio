@@ -1,0 +1,79 @@
+ASSIGNMENT 10: DEEP OPEN SOURCE INTELLIGENCE (OSINT)
+TASK 1: GOOGLE DORKING
+===============================================
+
+PURPOSE:
+Document four Google Advanced Search queries for identifying
+potentially exposed information in publicly indexed search results.
+
+DORK 1: DATABASE CONFIGURATION FILES
+-----------------------------------------------
+Query:
+intitle:"index of" "db.php" OR "config.php"
+
+Purpose:
+Identify potentially indexed directory listings referencing
+database configuration filenames.
+
+Security Relevance:
+Possible information disclosure and configuration exposure.
+
+DORK 2: EXPOSED GIT DIRECTORIES
+-----------------------------------------------
+Query:
+intitle:"index of" "/.git"
+
+Purpose:
+Identify search results potentially referencing publicly
+indexed Git repository directories.
+
+Security Relevance:
+Possible source-code and repository metadata exposure.
+
+DORK 3: WEBCAM INTERFACE SEARCH
+-----------------------------------------------
+Query:
+inurl:view/view.shtml intitle:"Live View"
+
+Purpose:
+Identify search results referencing a particular webcam
+interface URL pattern.
+
+Security Relevance:
+Potential exposure of camera interface pages and privacy risks.
+
+DORK 4: PASSWORD-RELATED EXCEL FILES
+-----------------------------------------------
+Query:
+filetype:xlsx OR filetype:xls intext:"password" intext:"username"
+
+Purpose:
+Identify indexed spreadsheet search results containing
+password-related and username-related terms.
+
+Security Relevance:
+Possible accidental disclosure of sensitive documents.
+
+-----------------------------------------------
+INVESTIGATION SAFETY RULES
+-----------------------------------------------
+
+1. Inspect Google Search Results only.
+2. Do not click suspicious result links.
+3. Do not open exposed directories or files.
+4. Do not download configuration files or spreadsheets.
+5. Do not access or control webcam interfaces.
+6. Do not collect, copy or use credentials.
+7. Do not publish personal or sensitive information.
+
+-----------------------------------------------
+STATUS
+-----------------------------------------------
+
+Dork 1: Searched (see screenshots folder).
+Dork 2: Searched.
+Dork 3: Searched.
+Dork 4: Searched.
+
+A search result alone does not prove that any sensitive
+information is exposed.
