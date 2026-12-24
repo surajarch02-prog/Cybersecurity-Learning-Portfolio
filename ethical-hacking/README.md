@@ -12,3 +12,4 @@
 | 5 | Linux Security and Networking | [Files](Assignment_5_Linux_Security_and_Networking_Suraj/) | Approved |
 | 6 | Deep Dive into Networking | [Files](Assignment_6_Deep_Dive_into_Networking_Suraj/) | Approved |
 | 8 | Hacking Web Cookies and Sessions | [Files](Assignment_8_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
+| 9 | SOP and CORS Misconfigurations | [Files](Assignment_9_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |

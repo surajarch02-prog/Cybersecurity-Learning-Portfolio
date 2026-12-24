@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORS Misconfiguration - Educational Demo</title>
+</head>
+<body>
+    <h1>CORS Misconfiguration Demonstration</h1>
+
+    <h2>Scenario</h2>
+    <p>
+        A malicious website attempts to read private information
+        from a fictional authenticated API.
+    </p>
+
+    <p>Fictional API: https://bank.example/api/balance</p>
+    <p>Attacker origin: https://evil.example</p>
+
+    <h2>Illustrative JavaScript</h2>
+
+    <pre><code>
+fetch("https://bank.example/api/balance", {
+    credentials: "include"
+})
+.then(response => response.json())
+.then(data => {
+    document.body.textContent =
+        "Account balance: " + data.balance;
+})
+.catch(error => {
+    document.body.textContent =
+        "The response could not be read: " + error;
+});
+    </code></pre>
+
+    <h2>Security Explanation</h2>
+    <ul>
+        <li>CORS controls cross-origin response sharing.</li>
+        <li>Wildcard ACAO does not permit credentialed response sharing.</li>
+        <li>Credentialed CORS requires an explicit permitted origin.</li>
+        <li>Unrestricted origin reflection can expose private responses.</li>
+    </ul>
+
+    <h2>Safety Notice</h2>
+    <p>
+        This is an educational demonstration.
+        The JavaScript is displayed as text and is not executed.
+        No real banking service or external target is accessed.
+    </p>
+</body>
+</html>
