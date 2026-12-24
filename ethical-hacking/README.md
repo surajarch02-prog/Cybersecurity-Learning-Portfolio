@@ -14,3 +14,4 @@
 | 8 | Hacking Web Cookies and Sessions | [Files](Assignment_08_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
 | 9 | SOP and CORS Misconfigurations | [Files](Assignment_09_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |
 | 10 | Deep Open Source Intelligence (OSINT) | [Files](Assignment_10_Deep_OSINT_Suraj/) | Approved |
+| 12 | Advanced Recon Workflow | [Files](Assignment_12_Advanced_Recon_Workflow_Suraj/) | Pending (Task 1 crt.sh blocked) |
