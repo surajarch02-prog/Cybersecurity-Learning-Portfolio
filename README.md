@@ -1,4 +1,4 @@
-![Cybersecurity Learning Portfolio](assets/banner.svg)
+![Cybersecurity Learning Portfolio](assets/kali-banner.svg)
 
 # Cybersecurity Learning Portfolio
 
