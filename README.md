@@ -1,10 +1,14 @@
+![Cybersecurity Learning Portfolio](assets/banner.svg)
+
 # Cybersecurity Learning Portfolio
 
 **Suraj** · Cybersecurity learner · Authorized labs and technical documentation
 
 This repository records my cybersecurity learning, practical exercises and reports.
 
-**Status:** Initial setup, learning in progress
+**Status:** Learning in progress
+
+**Quick links:** [Coursework](#coursework-ethical-hacking) · [Roadmap](#roadmap) · [Lab report template](docs/lab-report-template.md) · [Ethics](#ethical-testing-commitment)
 
 ## Learner Profile
 
@@ -52,7 +56,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 
 ## Lab Report Format
 
-Each lab report will aim to include:
+New lab reports can start from the [template](docs/lab-report-template.md). Each report will aim to include:
 
 1. Objective and authorized scope
 2. Lab environment and configuration
@@ -64,12 +68,24 @@ Each lab report will aim to include:
 
 ## Roadmap
 
-1. Cybersecurity and networking fundamentals
-2. Linux and system administration
-3. Reconnaissance, scanning and enumeration
-4. Web technologies and application security
-5. Authorized vulnerability assessment exercises
-6. Root cause analysis, remediation and reporting
+```mermaid
+flowchart TD
+    A[1. Cybersecurity and networking fundamentals] --> B[2. Linux and system administration]
+    B --> C[3. Reconnaissance, scanning and enumeration]
+    C --> D[4. Web technologies and application security]
+    D --> E[5. Authorized vulnerability assessment]
+    E --> F[6. Root cause analysis, remediation and reporting]
+```
+
+## Repository Structure
+
+```
+.
+├── README.md
+├── assets/            images used in the README
+├── docs/              templates
+└── ethical-hacking/   course assignments and evidence
+```
 
 ## Ethical Testing Commitment
 
