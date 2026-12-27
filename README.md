@@ -35,6 +35,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 10 | Deep Open Source Intelligence (OSINT) | [View files](ethical-hacking/Assignment_10_Deep_OSINT_Suraj/) | Approved |
 | 12 | Advanced Recon Workflow (Certificate Transparency, Amass) | [View files](ethical-hacking/Assignment_12_Advanced_Recon_Workflow_Suraj/) | Pending (Task 1 crt.sh blocked) |
 | 13 | Fuzzing for Hidden Treasures (ffuf) | [View files](ethical-hacking/Assignment_13_Fuzzing_for_Hidden_Treasures_Suraj/) | Approved |
+| 14 | Vulnerability Scanning with Nuclei | [View files](ethical-hacking/Assignment_14_Vulnerability_Scanning_with_Nuclei_Suraj/) | Approved |
 
 ## Focus Areas
 
