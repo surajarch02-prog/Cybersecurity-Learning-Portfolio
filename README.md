@@ -33,6 +33,7 @@ This repository records my cybersecurity learning, practical exercises and repor
 | 8 | Hacking Web Cookies and Sessions | [View files](ethical-hacking/Assignment_08_Hacking_Web_Cookies_and_Sessions_Suraj/) | Approved |
 | 9 | SOP and CORS Misconfigurations | [View files](ethical-hacking/Assignment_09_SOP_and_CORS_Misconfigurations_Suraj/) | Approved |
 | 10 | Deep Open Source Intelligence (OSINT) | [View files](ethical-hacking/Assignment_10_Deep_OSINT_Suraj/) | Approved |
+| 11 | Advanced Social Engineering (awareness and SET setup) | [View files](ethical-hacking/Assignment_11_Advanced_Social_Engineering_Suraj/) | Approved |
 | 12 | Advanced Recon Workflow (Certificate Transparency, Amass) | [View files](ethical-hacking/Assignment_12_Advanced_Recon_Workflow_Suraj/) | Pending (Task 1 crt.sh blocked) |
 | 13 | Fuzzing for Hidden Treasures (ffuf) | [View files](ethical-hacking/Assignment_13_Fuzzing_for_Hidden_Treasures_Suraj/) | Approved |
 | 14 | Vulnerability Scanning with Nuclei | [View files](ethical-hacking/Assignment_14_Vulnerability_Scanning_with_Nuclei_Suraj/) | Approved |
